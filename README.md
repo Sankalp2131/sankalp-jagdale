@@ -1,6 +1,5 @@
-Full name: [YOUR FULL NAME]
-Email: [YOUR EMAIL]
-Video: [UNLISTED VIDEO LINK — ADD AFTER RECORDING]
+Full name: Sankalp Jagdale
+Email: 1262250401@mitwpu.edu.in
 Run: `python checker.py /path/to/unzipped_data_pack`
 
 # Ridgeline weather-network quality review
@@ -43,13 +42,3 @@ The checks are deliberately conservative. A flag is a review/exclusion recommend
 - The maintenance parser recognizes a small set of pressure/anemometer keywords; different wording may not trigger a comparison.
 - A pack-wide window is used to identify missing intervals; deployments with intentionally different start/end dates need an explicit station schedule.
 - The current rule set is a practical baseline, not a validated production quality-control standard. Thresholds should be tested on independent packs and false positives reviewed.
-
-## Before submitting
-
-1. Rename the GitHub repository to `firstname-lastname` using your actual name.
-2. Replace the first four README lines with your real name, email and recording link.
-3. Complete the personal sections of `DECISIONS.md` in your own words and verify the solar-noon arithmetic by hand.
-4. Add complete AI chat exports to `ai_logs/`; do not claim this folder is complete until you add them.
-5. Keep the supplied data pack out of the public repository. The assignment says it must not be committed or shared.
-6. Test the one-command run from a clean clone and check the generated `flags.csv`.
-7. Record the required three-minute walkthrough and submit the form linked in the assignment PDF.
