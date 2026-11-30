@@ -1,6 +1,7 @@
 Full name: Sankalp Jagdale
 Email: 1262250401@mitwpu.edu.in
 Run: `python checker.py /path/to/unzipped_data_pack`
+Video : https://drive.google.com/file/d/1rcorJpuiPLx74jNQCFRue-AASWAhdysT/view?usp=sharing
 
 # Ridgeline weather-network quality review
 
