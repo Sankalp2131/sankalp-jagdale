@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Ridgeline network | station health brief</title>
+    <style>
+      @page {
+        size: A4;
+        margin: 13mm;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        font:
+          10.2pt/1.38 Arial,
+          Helvetica,
+          sans-serif;
+        color: #17232b;
+        margin: 0;
+        background: #fff;
+      }
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        border-bottom: 3px solid #183d45;
+        padding-bottom: 10px;
+        margin-bottom: 12px;
+      }
+      .kicker {
+        font-size: 8pt;
+        letter-spacing: 1.6px;
+        text-transform: uppercase;
+        color: #517178;
+        font-weight: 700;
+      }
+      h1 {
+        font-size: 25pt;
+        line-height: 1.02;
+        margin: 5px 0 4px;
+        color: #12333b;
+      }
+      h2 {
+        font-size: 12pt;
+        margin: 15px 0 6px;
+        color: #12333b;
+      }
+      .sub {
+        color: #53676d;
+        font-size: 9pt;
+      }
+      .stamp {
+        font-size: 8pt;
+        text-align: right;
+        color: #53676d;
+      }
+      .callout {
+        background: #edf4f2;
+        border-left: 4px solid #1b6970;
+        padding: 9px 12px;
+        margin: 12px 0;
+      }
+      .callout strong {
+        color: #123d43;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+      }
+      .metric {
+        border: 1px solid #d6e0df;
+        padding: 8px 10px;
+      }
+      .metric b {
+        font-size: 16pt;
+        color: #174d55;
+        display: block;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 8.5pt;
+      }
+      th {
+        text-align: left;
+        background: #eaf0ef;
+        color: #24444a;
+        padding: 6px;
+      }
+      td {
+        padding: 5px 6px;
+        border-bottom: 1px solid #dce4e3;
+        vertical-align: top;
+      }
+      .tag {
+        font-weight: 700;
+        color: #8b3d25;
+      }
+      .good {
+        color: #17634e;
+        font-weight: 700;
+      }
+      .muted {
+        color: #617278;
+      }
+      ol {
+        margin: 5px 0 0 17px;
+        padding: 0;
+      }
+      li {
+        margin: 4px 0;
+      }
+      .small {
+        font-size: 8pt;
+        color: #5b6c70;
+        margin-top: 11px;
+        border-top: 1px solid #d6e0df;
+        padding-top: 7px;
+      }
+      @media print {
+        body {
+          font-size: 9.6pt;
+        }
+        .callout {
+          break-inside: avoid;
+        }
+        table {
+          break-inside: avoid;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div>
+        <div class="kicker">Field operations · 6-week review</div>
+        <h1>Network health<br />brief</h1>
+        <div class="sub">
+          Ridgeline Schools Weather Network · 1 Mar–11 Apr 2025
+        </div>
+      </div>
+      <div class="stamp">
+        DECISION NOTE<br /><b>For the network coordinator</b><br />Prepared from
+        station logs + volunteer notes
+      </div>
+    </header>
+    <div class="callout">
+      <strong>Recommended visit: S05 — Eastside Rec Centre.</strong> Send the
+      technician here first. Humidity is persistently pinned near 100% and 451
+      readings exceed the physical 100% limit; the volunteer had already
+      questioned the reading. Check the RH probe and its exposure before
+      attempting any correction. S02 is the next priority because its pressure
+      board was swapped without calibration.
+    </div>
+    <div class="grid">
+      <div class="metric">
+        <b>8</b><span class="muted">stations reviewed</span>
+      </div>
+      <div class="metric">
+        <b>6 / 8</b
+        ><span class="muted"
+          >have at least one channel or timestamp issue flagged</span
+        >
+      </div>
+    </div>
+    <h2>What can go into the spring summary?</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Station</th>
+          <th>Use decision</th>
+          <th>Evidence / treatment</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>S01</b><br />Saddle Ridge Hut</td>
+          <td class="good">Use</td>
+          <td>No high-confidence issue detected by these checks.</td>
+        </tr>
+        <tr>
+          <td><b>S02</b><br />North Mesa School</td>
+          <td><span class="tag">Exclude pressure after 21 Mar</span></td>
+          <td>
+            Pressure median shifts by 13.1 hPa after uncalibrated board
+            replacement. Other channels remain provisionally usable.
+          </td>
+        </tr>
+        <tr>
+          <td><b>S03</b><br />Valley Library</td>
+          <td><span class="tag">Remove 4 temp points</span></td>
+          <td>
+            Four isolated exact −40°C / 85°C values; retain surrounding
+            temperature series after point-level exclusion.
+          </td>
+        </tr>
+        <tr>
+          <td><b>S04</b><br />Foothills Community Garden</td>
+          <td class="good">Use provisionally</td>
+          <td>
+            No decisive channel fault found. Keep the repaint note in mind when
+            interpreting exposure-related measurements.
+          </td>
+        </tr>
+        <tr>
+          <td><b>S05</b><br />Eastside Rec Centre</td>
+          <td><span class="tag">Exclude humidity</span></td>
+          <td>
+            451 RH values exceed 100%; 543 readings sit at or above 99.5% in
+            sustained runs. Other channels provisional.
+          </td>
+        </tr>
+        <tr>
+          <td><b>S06</b><br />South Hills Fire Station</td>
+          <td><span class="tag">Repair time series; review RH</span></td>
+          <td>
+            36 duplicate timestamps around 24 Mar reboot; 36 late-pack intervals
+            absent. A sustained near-saturated RH run also needs checking.
+          </td>
+        </tr>
+        <tr>
+          <td><b>S07</b><br />Riverbend Farm</td>
+          <td><span class="tag">Exclude wind after 26 Mar</span></td>
+          <td>
+            7-day median wind falls from 11.25 to 1.80 km/h after a
+            different-brand anemometer was fitted.
+          </td>
+        </tr>
+        <tr>
+          <td><b>S08</b><br />Plains Grange Hall</td>
+          <td><span class="tag">Resolve timestamps first</span></td>
+          <td>
+            144 duplicate rows on 5 Apr and 214 missing 10-minute intervals in
+            the pack-wide window. Do not treat the duplicate day as extra
+            coverage.
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <h2>Technician plan · one hour at S05</h2>
+    <ol>
+      <li>
+        <b>First 10 min:</b> compare the logger RH value with a trusted handheld
+        hygrometer in the same air, noting temperature and time.
+      </li>
+      <li>
+        <b>Next 20 min:</b> inspect probe, cable/connector, radiation shield and
+        mounting for condensation, contamination or water ingress.
+      </li>
+      <li>
+        <b>Next 20 min:</b> dry/clean only as the manufacturer permits; check
+        calibration against a reference and record before/after readings.
+      </li>
+      <li>
+        <b>Final 10 min:</b> document sensor model, serial number, calibration
+        result and whether replacement is needed. Do not retrospectively invent
+        corrected RH values.
+      </li>
+    </ol>
+    <div class="small">
+      <b>Interpretation:</b> “Use” means no high-confidence fault was found by
+      the implemented checks, not that every measurement is independently
+      verified. Exclusions are channel-specific wherever possible. Duplicate
+      records must be reconciled against raw logger exports before choosing
+      which copy to retain. Extreme weather is not rejected solely for being
+      unusual. Checker output is a conservative triage aid, not an automated
+      ground-truth label.
+    </div>
+  </body>
+</html>

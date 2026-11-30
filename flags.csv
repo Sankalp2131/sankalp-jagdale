@@ -1,0 +1,12 @@
+station_id,channel,start_utc,end_utc,issue,action,note
+S02,pressure_hpa,21-03-2025 00:00,28-03-2025 00:00,pressure level shift,exclude,7-day median changed from 829.20 to 842.30 after logged maintenance (13.10 change); calibration/compatibility not documented.
+S03,temp_c,12-03-2025 03:40,08-04-2025 09:50,physical range violation (-60 to 60),exclude,2 values outside broad physical bounds; inspect raw records and sensor diagnostics.
+S03,temp_c,05-03-2025 14:20,08-04-2025 09:50,temperature sentinel-like values,exclude,4 exact -40/85 C readings; these are isolated and inconsistent with adjacent values.
+S05,rh_pct,07-03-2025 12:10,11-03-2025 00:00,physical range violation (0 to 100),exclude,451 values outside broad physical bounds; inspect raw records and sensor diagnostics.
+S05,rh_pct,06-03-2025 14:00,04-04-2025 11:00,persistent near-100% humidity,exclude,543 readings in contiguous runs at or above 99.5% (at least 6 hours); inspect humidity sensor before using this channel.
+S06,all,24-03-2025 10:10,24-03-2025 16:00,duplicate timestamps,exclude,36 repeated timestamp rows; preserve one record per UTC interval after checking row contents.
+S06,timestamp_utc,11-04-2025 18:00,11-04-2025 23:50,missing logging intervals,exclude,36 expected 10-minute timestamps are absent within the pack-wide observation window.
+S06,rh_pct,29-03-2025 05:40,04-04-2025 04:00,persistent near-100% humidity,exclude,39 readings in contiguous runs at or above 99.5% (at least 6 hours); inspect humidity sensor before using this channel.
+S07,wind_kmh,26-03-2025 00:00,02-04-2025 00:00,wind level shift,exclude,7-day median changed from 11.25 to 1.80 after logged maintenance (9.45 change); calibration/compatibility not documented.
+S08,all,05-04-2025 00:00,05-04-2025 23:50,duplicate timestamps,exclude,144 repeated timestamp rows; preserve one record per UTC interval after checking row contents.
+S08,timestamp_utc,16-03-2025 14:00,18-03-2025 01:30,missing logging intervals,exclude,214 expected 10-minute timestamps are absent within the pack-wide observation window.
